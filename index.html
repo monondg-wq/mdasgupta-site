@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M Dasgupta — Senior Finance Leader</title>
+<meta name="description" content="M Dasgupta — Senior Finance Leader. Global tax, governance and financial reporting across APAC, SEA, US and India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1c1a17;
+    --muted: #6b5e50;
+    --accent: #5a3e2b;
+    --line: #d8d0c2;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "DM Sans", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    border-bottom: 1px solid var(--line);
+    max-width: 960px; margin: 0 auto;
+  }
+  header .wrap {
+    max-width: 960px;
+    display: flex; justify-content: space-between; align-items: center;
+    height: 72px;
+  }
+  .brand { font-family: "Cormorant Garamond", serif; font-size: 1.35rem; font-weight: 500; }
+  .nav-link { color: var(--accent); font-weight: 500; font-size: 0.95rem; letter-spacing: 0.02em; }
+  .nav-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  .hero {
+    min-height: calc(100vh - 72px);
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; padding: 80px 0;
+  }
+  .eyebrow {
+    font-size: 0.78rem; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--muted); margin-bottom: 28px;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", serif; font-weight: 500;
+    font-size: clamp(3rem, 9vw, 4.6rem); line-height: 1.05;
+  }
+  .subtitle {
+    font-family: "Cormorant Garamond", serif; font-size: 1.45rem;
+    color: var(--muted); margin-top: 14px;
+  }
+  .intro { margin: 32px auto 0; max-width: 620px; font-size: 1.05rem; color: #3a352f; }
+  .btn {
+    display: inline-block; margin-top: 44px;
+    padding: 16px 40px; border: 1px solid var(--line);
+    font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--accent); background: #fff;
+    box-shadow: 0 4px 18px rgba(60, 45, 30, 0.08);
+    transition: background .2s, color .2s;
+  }
+  .btn:hover { background: var(--accent); color: #fff; }
+
+  .expertise { padding: 90px 0 110px; }
+  .section-label {
+    text-align: center; font-size: 0.78rem; letter-spacing: 0.28em;
+    text-transform: uppercase; color: var(--muted); margin-bottom: 56px;
+  }
+  .list { list-style: none; }
+  .list li {
+    display: flex; align-items: baseline; gap: 20px;
+    padding: 22px 0; border-bottom: 1px solid var(--line);
+  }
+  .list li:last-child { border-bottom: none; }
+  .num { font-size: 0.8rem; color: #a2978a; min-width: 18px; }
+  .item { font-family: "Cormorant Garamond", serif; font-size: 1.6rem; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    max-width: 960px; margin: 0 auto;
+    text-align: center; padding: 32px 24px 48px;
+    color: var(--muted); font-size: 0.92rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">M Dasgupta</a>
+    <a class="nav-link js-mail" href="#contact">Connect</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Global Tax · Governance · Financial Reporting</p>
+      <h1>M Dasgupta</h1>
+      <p class="subtitle">Senior Finance Leader</p>
+      <p class="intro">
+        Trusted partner to senior leadership across APAC, SEA, US, and India. Proven in
+        optimising tax structures, managing regulatory complexity, and strengthening
+        governance frameworks across multi-entity and cross-border environments.
+      </p>
+      <a class="btn js-mail" id="contact" href="#contact">Connect with me</a>
+    </div>
+  </section>
+
+  <section class="expertise">
+    <div class="wrap">
+      <p class="section-label">Areas of Expertise</p>
+      <ul class="list">
+        <li><span class="num">01</span><span class="item">Global Tax Strategy</span></li>
+        <li><span class="num">02</span><span class="item">Cross-Border Governance</span></li>
+        <li><span class="num">03</span><span class="item">Multi-Entity Financial Reporting</span></li>
+        <li><span class="num">04</span><span class="item">Regulatory Complexity</span></li>
+        <li><span class="num">05</span><span class="item">APAC · SEA · US · India Operations</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>&copy; <span id="yr">2026</span> M Dasgupta</footer>
+
+<script>
+  // The address is assembled in the browser so spam bots scanning the page source can't harvest it.
+  (function () {
+    var addr = ["md", "mdasgupta.com"].join("@");
+    document.querySelectorAll(".js-mail").forEach(function (a) {
+      a.href = "mailto:" + addr;
+    });
+    document.getElementById("yr").textContent = new Date().getFullYear();
+  })();
+</script>
+</body>
+</html>
